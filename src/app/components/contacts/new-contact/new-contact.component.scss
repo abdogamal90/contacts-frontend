@@ -544,3 +544,134 @@
     }
   }
 }
+
+/* Archive theme overrides */
+.new-contact-container {
+  background:
+    radial-gradient(circle at top left, rgba(184, 94, 59, 0.12), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(120, 130, 93, 0.12), transparent 26%),
+    linear-gradient(180deg, #fbf5ed 0%, var(--paper) 100%);
+}
+
+.new-contact-container .form-card,
+.new-contact-container .tags-section,
+.new-contact-container .selected-tags,
+.new-contact-container .existing-tags .tag-suggestions .tag-suggestion,
+.new-contact-container .form-group select,
+.new-contact-container .form-group input,
+.new-contact-container .form-group textarea,
+.new-contact-container .checkbox-container {
+  background: rgba(255, 248, 239, 0.92);
+  border-color: rgba(219, 200, 182, 0.95);
+  box-shadow: 0 14px 30px rgba(71, 50, 36, 0.08);
+}
+
+.new-contact-container .form-header h2,
+.new-contact-container .form-group label,
+.new-contact-container .form-group .checkbox-label,
+.new-contact-container .form-group .suggestion-label,
+.new-contact-container .tag-counter,
+.new-contact-container .char-count {
+  color: var(--ink);
+}
+
+.new-contact-container .form-header .subtitle,
+.new-contact-container .form-group .optional,
+.new-contact-container .form-group .char-count,
+.new-contact-container .existing-tags .suggestion-label {
+  color: var(--muted);
+}
+
+.new-contact-container .form-header h2,
+.new-contact-container .tag-counter,
+.new-contact-container .suggestion-label {
+  font-family: 'Fraunces', serif;
+}
+
+.new-contact-container .form-group .icon,
+.new-contact-container .tag-suggestion.active,
+.new-contact-container .btn-add-tag,
+.new-contact-container .form-actions .btn-primary {
+  background: linear-gradient(135deg, var(--ink) 0%, #4a3b33 100%);
+  color: var(--paper-strong);
+}
+
+.new-contact-container .form-group input:focus,
+.new-contact-container .form-group textarea:focus,
+.new-contact-container .form-group select:focus,
+.new-contact-container .tag-input-container input:focus {
+  border-color: rgba(184, 94, 59, 0.55);
+  box-shadow: 0 0 0 4px rgba(184, 94, 59, 0.12);
+}
+
+.new-contact-container .form-actions .btn-secondary {
+  background: rgba(255, 248, 239, 0.84);
+  color: var(--ink);
+  border: 1px solid rgba(219, 200, 182, 0.95);
+}
+
+.new-contact-container .form-actions .btn-primary:hover:not(:disabled),
+.new-contact-container .btn-add-tag:hover,
+.new-contact-container .tag-suggestion.active:hover,
+.new-contact-container .form-actions .btn-secondary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 36px rgba(71, 50, 36, 0.14);
+}
+
+.new-contact-container .tag-chip,
+.new-contact-container .checkbox-container,
+.new-contact-container .btn-add-tag,
+.new-contact-container .form-actions button,
+.new-contact-container .tag-suggestion {
+  border-radius: 999px;
+}
+
+.new-contact-container .selected-tags .tag-chip,
+.new-contact-container .tag-suggestion.active,
+.new-contact-container .checkbox-container input[type="checkbox"]:checked + .checkbox-custom,
+.new-contact-container .form-group input.invalid,
+.new-contact-container .form-group textarea.invalid,
+.new-contact-container .form-group select.invalid {
+  border-color: var(--ink);
+}
+
+.new-contact-container {
+  min-height: calc(100vh - 76px);
+  background: transparent;
+}
+
+.new-contact-container .form-card,
+.new-contact-container .form-group input,
+.new-contact-container .form-group textarea,
+.new-contact-container .form-group select,
+.new-contact-container .tag-input-container input {
+  border-color: var(--line);
+  border-radius: var(--control-radius);
+  background: var(--paper-strong);
+  box-shadow: none;
+}
+
+.new-contact-container .form-header h2,
+.new-contact-container .form-group label {
+  color: var(--ink);
+}
+
+.new-contact-container .form-header h2 {
+  font-family: 'Fraunces', serif;
+}
+
+.new-contact-container .form-actions button,
+.new-contact-container .btn-add-tag {
+  border-radius: var(--control-radius);
+}
+
+.new-contact-container .form-actions .btn-primary,
+.new-contact-container .btn-add-tag {
+  background: var(--accent);
+  box-shadow: none;
+}
+
+.new-contact-container .form-actions .btn-secondary {
+  background: transparent;
+  color: var(--ink);
+}

@@ -1,4 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideHttpClient } from '@angular/common/http';
+import { provideRouter } from '@angular/router';
 
 import { EditContactComponent } from './edit-contact.component';
 
@@ -8,7 +10,8 @@ describe('EditContactComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [EditContactComponent]
+      imports: [EditContactComponent],
+      providers: [provideHttpClient(), provideRouter([])]
     })
     .compileComponents();
 

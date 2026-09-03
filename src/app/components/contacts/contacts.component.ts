@@ -183,7 +183,7 @@ export class ContactsComponent implements OnInit {
       return;
     }
     this.contactId = contact._id;
-    this.socketService.startEditing(contact._id, this.username);
+    this.socketService.startEditing(contact._id);
     
     this.contactForm = new FormGroup({
       name: new FormControl(contact.name, [
