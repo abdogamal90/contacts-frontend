@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 import { FormBuilder, FormGroup, Validators, ReactiveFormsModule } from '@angular/forms';
 import { AuthService } from '../services/auth.service';
 import { CommonModule } from '@angular/common';
+import { SocketService } from '../services/socket.service';
 import { NotificationService } from '../services/notification.service';
 
 @Component({
@@ -17,7 +18,8 @@ export class ProfileComponent {
   constructor(
     private fb: FormBuilder, 
     private auth: AuthService,
-    private notification: NotificationService
+    private notification: NotificationService,
+    private socket: SocketService
   ) {
     this.usernameForm = this.fb.group({
       username: ['', Validators.required]
@@ -58,6 +60,7 @@ export class ProfileComponent {
         if (typeof window !== 'undefined') {
           localStorage.setItem('username', username);
         }
+        this.socket.reconnect();
       },
       (error) => {
         this.notification.handleError(error, 'Failed to update username');

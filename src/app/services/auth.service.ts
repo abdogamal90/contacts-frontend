@@ -54,7 +54,15 @@ export class AuthService {
 
   // Update username
   updateUsername(username: string) {
-    return this.http.put(`${this.apiUrl}/user/username`, { username });
+    // The API signs the username into the JWT, so a rename returns a fresh token.
+    return this.http.put<{ token?: string }>(`${this.apiUrl}/user/username`, { username })
+      .pipe(
+        tap(res => {
+          if (res?.token && typeof window !== 'undefined' && window.localStorage) {
+            localStorage.setItem('token', res.token);
+          }
+        })
+      );
   }
 
   // Update password (requires oldPassword and newPassword)

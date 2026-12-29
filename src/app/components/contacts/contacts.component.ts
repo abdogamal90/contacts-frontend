@@ -81,8 +81,7 @@ export class ContactsComponent implements OnInit {
       tags: this.selectedTags,
       tagLogic: this.tagLogic,
       category: this.category,
-      isFavorite: this.isFavorite,
-      search: this.filters.name || undefined
+      isFavorite: this.isFavorite
     };
 
     this.contactsService.getContacts(filters, this.page, this.pageSize, { sortBy: this.sortBy, sortOrder: this.sortOrder }).subscribe({
