@@ -9,18 +9,18 @@
   NODE_VERSION = "20"
 
 # =============================================================================
-# Proxy: forward /api/* and /socket.io/* to EC2 so the browser stays on HTTPS
+# Proxy: forward /api/* and /socket.io/* to the API over HTTPS (needs a TLS endpoint, ideally a domain with a valid certificate)
 # Replace the IP/port below with your actual EC2 public IP and port.
 # =============================================================================
 [[redirects]]
   from   = "/api/*"
-  to     = "http://3.84.133.199:8000/api/:splat"
+  to     = "https://3.84.133.199:8000/api/:splat"
   status = 200
   force  = true
 
 [[redirects]]
   from   = "/socket.io/*"
-  to     = "http://3.84.133.199:8000/socket.io/:splat"
+  to     = "https://3.84.133.199:8000/socket.io/:splat"
   status = 200
   force  = true
 
